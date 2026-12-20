@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.8.0](https://github.com/cineko-org/contracts/compare/v3.7.0...v3.8.0) (2026-12-20)
+
+
+### Features
+
+* let monitors skip showtimes before a minimum days-ahead ([#38](https://github.com/cineko-org/contracts/issues/38)) ([6126623](https://github.com/cineko-org/contracts/commit/612662343e39179b3db916eca145b226bb4e09b8))
+
 ## [3.7.0](https://github.com/cineko-org/contracts/compare/v3.6.1...v3.7.0) (2026-08-24)
 
 
