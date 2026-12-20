@@ -140,6 +140,12 @@ message Monitor {
   }];
   string seat_type = 15 [(buf.validate.field).string.min_len = 1];
   bool watch_cancellation_seats = 16;
+  // Showtimes on a date fewer than this many days after the local today are
+  // never booked. 0 allows today; 1 starts from tomorrow.
+  int32 min_days_ahead = 17 [(buf.validate.field).int32 = {
+    gte: 0
+    lte: 30
+  }];
 }
 
 message Reservation {
